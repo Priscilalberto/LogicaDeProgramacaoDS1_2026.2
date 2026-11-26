@@ -1,0 +1,21 @@
+# TODO: Crie a matriz 2x2 e calcule a soma
+#matriz = [
+#    [0, 0],
+#    [0, 0]
+#]
+
+# Escreva a lógica de soma aqui
+# Crie a matriz 2x2
+matriz = [
+    [1, 2],
+    [3, 4]
+]
+
+# Calcule a soma
+soma = 0
+
+for linha in matriz:
+    for numero in linha:
+        soma += numero
+
+print("A soma é:", soma)

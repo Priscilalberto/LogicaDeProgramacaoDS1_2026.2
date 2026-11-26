@@ -12,3 +12,21 @@ SUA MISSÃO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+# Lista com itens duplicados
+itens = ["Caderno", "Caneta", "Lápis", "Caneta", "Caderno"]
+
+# 1. Eliminar duplicatas usando set
+itens_unicos = set(itens)
+
+print("Itens únicos:", itens_unicos)
+
+# Dicionário do laboratório
+inventario = {
+    "Caderno": 10,
+    "Caneta": 5,
+    "Lápis": 8
+}
+
+# 2. Consultar chaves usando get()
+print("Quantidade de canetas:", inventario.get("Caneta", 0))
+print("Quantidade de borrachas:", inventario.get("Borracha", 0))
